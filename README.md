@@ -4,7 +4,7 @@
 
 # ❤️ Heart Disease Prediction App
 
-**Live Demo →** *heartdisease-predictor-31.streamlit.app*
+**Live Demo →** *(https://heartcare-predictor.streamlit.app/)*
 
 ## 🚀 What is this?
 
@@ -40,26 +40,5 @@ This project aims to:
 
 ---
 
-## 🛠️ How to Run Locally
-
-
-# Clone the repository
-git clone https://github.com/T-Syam-Kumar/Heart_disease-predictor.git
-cd Heart_disease-predictor
-
-# Create virtual environment
-python -m venv venv
-
-# Activate environment
-# Windows:
-venv\Scripts\activate
-# macOS / Linux:
-source venv/bin/activate
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the Streamlit app
-streamlit run app.py
 
 
